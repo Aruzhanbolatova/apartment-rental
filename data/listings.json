@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Signature residence in Yesil",
+    "city": "Astana",
+    "rooms": 2,
+    "pricePerMonth": 550000,
+    "furnished": true
+  },
+  {
+    "id": 2,
+    "title": "Architectural suite near the river",
+    "city": "Astana",
+    "rooms": 3,
+    "pricePerMonth": 780000,
+    "furnished": true
+  },
+  {
+    "id": 3,
+    "title": "Duplex residence in Nura",
+    "city": "Astana",
+    "rooms": 4,
+    "pricePerMonth": 1250000,
+    "furnished": true
+  },
+  {
+    "id": 4,
+    "title": "Panoramic city residence",
+    "city": "Almaty",
+    "rooms": 3,
+    "pricePerMonth": 890000,
+    "furnished": true
+  },
+  {
+    "id": 5,
+    "title": "Grand furnished suite",
+    "city": "Almaty",
+    "rooms": 2,
+    "pricePerMonth": 1100000,
+    "furnished": true
+  },
+  {
+    "id": 6,
+    "title": "Executive apartment in Uralsk",
+    "city": "Uralsk",
+    "rooms": 2,
+    "pricePerMonth": 350000,
+    "furnished": true
+  },
+  {
+    "id": 7,
+    "title": "Contemporary residence in Karaganda",
+    "city": "Karaganda",
+    "rooms": 2,
+    "pricePerMonth": 320000,
+    "furnished": true
+  },
+  {
+    "id": 8,
+    "title": "Spacious premium apartment",
+    "city": "Shymkent",
+    "rooms": 3,
+    "pricePerMonth": 480000,
+    "furnished": true
+  },
+  {
+    "id": 9,
+    "title": "Private evening residence",
+    "city": "Almaty",
+    "rooms": 3,
+    "pricePerMonth": 950000,
+    "furnished": true
+  },
+  {
+    "id": 10,
+    "title": "Signature residence in Yesil",
+    "city": "Astana",
+    "rooms": 3,
+    "pricePerMonth": 1,
+    "furnished": true
+  },
+  {
+    "id": 11,
+    "title": "Luxury apartment near Khan Shatyr",
+    "city": "Astana",
+    "rooms": 3,
+    "pricePerMonth": 750000,
+    "furnished": true
+  },
+  {
+    "id": 12,
+    "title": "Luxury apartment near Khan Shatyr",
+    "city": "Astana",
+    "rooms": 3,
+    "pricePerMonth": 750000,
+    "furnished": true
+  }
+]
