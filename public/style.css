@@ -2,3 +2,19 @@
 
 /* Qonaq: warm, understated luxury */
 body{background:#171512;color:#eee5d7;font-family:Arial,Helvetica,sans-serif}.nav{padding-top:26px;padding-bottom:26px}.brand{font-family:Georgia,serif;font-size:30px;letter-spacing:5px;font-weight:400;color:#e9dcc8}.brand span{color:#bd9b68}.navlinks{color:#d0c3b0;font-weight:400;letter-spacing:.5px}.outline{border-color:#79674d;color:#e2c69a;border-radius:2px}.outline:hover{background:#302920;color:#f3dfbd}button{background:#b89967;color:#191510;border-radius:2px}button:hover{background:#dec49a}.hero{background:#24201b;border:1px solid #40372c;border-radius:0;min-height:490px;grid-template-columns: .9fr 1.1fr}.hero-copy{padding:58px 44px}.eyebrow{color:#c3a77b;letter-spacing:2.7px;font-size:10px}.hero h1,.section-head h2,.publish h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-1.5px}.hero h1{font-size:clamp(40px,4.8vw,67px)}.hero h1 em{color:#c6a77c}.hero p,.section-head p,.publish p{color:#c5b9a7}.hero-art img{display:block;width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.art-note{background:#201b16d9;color:#e8d8bd;border:1px solid #927b56;border-radius:0;letter-spacing:2px;font-size:10px}.search{background:#302a23;border:1px solid #61513c;border-radius:2px}.search select,input,select{background:#302a23;color:#eee5d7;border:1px solid #625440;border-radius:2px}.search select{border:0}.popular{color:#a99b88}.popular button{color:#d1ba97;border-color:#6b5943;border-radius:2px}.popular button:hover{background:#493a2a}.city-card,.city-card:nth-child(2n){background:#28231e;color:#e9dbc5;border:1px solid #504233;border-radius:0;min-height:100px}.city-card:hover{background:#473829}.city-card strong{font-family:Georgia,serif;font-weight:400}.city-card span{color:#bea98b}.cards article{background:#24201b;border:1px solid #4b3f31;border-radius:0}.room-art{height:225px;background:#302821}.room-art img{width:100%;height:100%;object-fit:cover;display:block}.room-art.no-photo{display:flex;align-items:center;justify-content:center;color:#b49b78;font-size:11px;letter-spacing:2px}.tag{color:#c2a375}.card-body h3{font-family:Georgia,serif;font-weight:400;font-size:23px}.card-body p{color:#c6b8a6}.card-body .price{color:#e7cfaa;font-weight:500}.details{color:#c9ac7c}.publish{border:1px solid #4b3f31;background:#262019;border-radius:0}.publish form{background:#1c1915;border:1px solid #4b3f31;border-radius:0}.publish h3{font-family:Georgia,serif;font-size:25px;font-weight:400}footer{border-color:#4b3f31;color:#b9aa96}#loadError{color:#ffb2a6}@media(max-width:800px){.hero{grid-template-columns:1fr}.hero-copy{padding:36px 24px}.hero-art{min-height:310px}.nav{padding:18px}.brand{font-size:23px;letter-spacing:3px}}@media(max-width:480px){.room-art{height:220px}.hero h1{font-size:42px}}
+
+/* Assignment 2 dashboard */
+.controls { display:flex; flex-wrap:wrap; gap:12px; align-items:end; margin:24px 0; }
+.controls label { display:flex; flex-direction:column; gap:6px; flex:1; min-width:120px; }
+.controls input, .controls select { width:100%; min-width:0; }
+.stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0;}
+.stat {display:flex;flex-direction:column;gap:8px;padding:16px;border:1px solid #514638;background:#29241e;}
+.stat strong {font-size:22px;color:#d4ba87;}.stat span{font-size:13px;}
+.card-actions,.pagination {display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.card-actions button {padding:8px 10px;font-size:12px;}.pagination{justify-content:center;margin:24px 0;}
+button:disabled {opacity:.45;cursor:not-allowed;}
+#detailsDialog {background:#25211c;color:#efe9dd;border:1px solid #a68a57;padding:28px;width:min(480px,90vw);max-height:85vh;overflow:auto;}
+#detailsDialog::backdrop {background:#000a;}
+#detailsDialog form {display:grid;gap:12px;margin:20px 0;}
+#detailsDialog label {display:grid;gap:5px;}
+[hidden] {display:none!important;}

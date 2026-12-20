@@ -72,14 +72,6 @@
     "furnished": true
   },
   {
-    "id": 10,
-    "title": "Signature residence in Yesil",
-    "city": "Astana",
-    "rooms": 3,
-    "pricePerMonth": 1,
-    "furnished": true
-  },
-  {
     "id": 11,
     "title": "Luxury apartment near Khan Shatyr",
     "city": "Astana",
@@ -88,11 +80,99 @@
     "furnished": true
   },
   {
-    "id": 12,
-    "title": "Luxury apartment near Khan Shatyr",
+    "id": 13,
+    "title": "Botanical garden apartment",
     "city": "Astana",
-    "rooms": 3,
-    "pricePerMonth": 750000,
+    "rooms": 2,
+    "pricePerMonth": 490000,
     "furnished": true
+  },
+  {
+    "id": 14,
+    "title": "Mountain view residence",
+    "city": "Almaty",
+    "rooms": 3,
+    "pricePerMonth": 790000,
+    "furnished": true
+  },
+  {
+    "id": 15,
+    "title": "Riverside studio",
+    "city": "Atyrau",
+    "rooms": 1,
+    "pricePerMonth": 280000,
+    "furnished": true
+  },
+  {
+    "id": 16,
+    "title": "Central park apartment",
+    "city": "Karaganda",
+    "rooms": 2,
+    "pricePerMonth": 290000,
+    "furnished": false
+  },
+  {
+    "id": 17,
+    "title": "Bright coastal residence",
+    "city": "Aktau",
+    "rooms": 3,
+    "pricePerMonth": 430000,
+    "furnished": true
+  },
+  {
+    "id": 18,
+    "title": "Modern city apartment",
+    "city": "Aktobe",
+    "rooms": 2,
+    "pricePerMonth": 260000,
+    "furnished": true
+  },
+  {
+    "id": 19,
+    "title": "Elegant apartment near the park",
+    "city": "Shymkent",
+    "rooms": 3,
+    "pricePerMonth": 410000,
+    "furnished": true
+  },
+  {
+    "id": 20,
+    "title": "Quiet central residence",
+    "city": "Pavlodar",
+    "rooms": 2,
+    "pricePerMonth": 240000,
+    "furnished": false
+  },
+  {
+    "id": 21,
+    "title": "Classic family apartment",
+    "city": "Kostanay",
+    "rooms": 3,
+    "pricePerMonth": 300000,
+    "furnished": true
+  },
+  {
+    "id": 22,
+    "title": "Lake district apartment",
+    "city": "Kokshetau",
+    "rooms": 2,
+    "pricePerMonth": 270000,
+    "furnished": true
+  },
+  {
+    "id": 23,
+    "title": "Premium terrace apartment",
+    "city": "Almaty",
+    "rooms": 4,
+    "pricePerMonth": 1150000,
+    "furnished": true
+  },
+  {
+    "id": 24,
+    "title": "Business district studio",
+    "city": "Astana",
+    "rooms": 1,
+    "pricePerMonth": 380000,
+    "furnished": false
   }
 ]

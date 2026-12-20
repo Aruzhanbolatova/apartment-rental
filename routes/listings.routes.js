@@ -1,0 +1,10 @@
+import { Router } from 'express';
+import * as controller from '../controllers/listings.controller.js';
+import { validateListing, validateViewing } from '../middleware/validateListing.js';
+import { methodNotAllowed } from '../middleware/errorHandler.js';
+const router = Router();
+router.route('/').get(controller.list).post(validateListing,controller.create).all(methodNotAllowed('GET, HEAD, POST'));
+router.route('/stats').get(controller.stats).all(methodNotAllowed('GET, HEAD'));
+router.route('/:id/viewings').post(validateViewing,controller.requestViewing).all(methodNotAllowed('POST'));
+router.route('/:id').get(controller.get).put(validateListing,controller.update).patch(validateListing,controller.update).delete(controller.remove).all(methodNotAllowed('GET, HEAD, PUT, PATCH, DELETE'));
+export default router;

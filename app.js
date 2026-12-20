@@ -1,0 +1,15 @@
+import express from 'express';
+import { fileURLToPath } from 'node:url';
+import routes from './routes/listings.routes.js';
+import { logger } from './middleware/logger.js';
+import { notFound, errorHandler } from './middleware/errorHandler.js';
+const app = express();
+const publicDir = fileURLToPath(new URL('./public/', import.meta.url));
+app.use(logger);
+app.use(express.json());
+app.use('/api/listings', routes);
+app.get('/', (req, res) => res.sendFile('index.html', { root: publicDir }));
+app.use(express.static(publicDir));
+app.use(notFound);
+app.use(errorHandler);
+export default app;
